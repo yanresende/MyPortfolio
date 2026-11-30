@@ -4,21 +4,8 @@ import Reveal from "@/components/layout/reveal"
 import ProjectCard from "../cards/project-card"
 import { useLanguage } from "@/contexts/language-context"
 import logoLmmAdvocacia from "../../../public/projects/logo-lmm-advocacia.png"
-import logoLumini from "../../../public/projects/logo-lumini.png"
-import logoSentinela from "../../../public/projects/logo-sentinela.png"
 import logoSamuel from "../../../public/projects/logo-samuel.png"
-import type { StaticImageData } from "next/image"
-
-type Project = {
-    id: string
-    title: string
-    description: string
-    tags: string[]
-    image: string | StaticImageData
-    link?: string
-    github?: string
-    details: string
-}
+import type { Project } from "../cards/project-card"
 
 interface ProjectsSectionProps {
     sectionRef: React.RefObject<HTMLElement>
@@ -33,7 +20,14 @@ export default function ProjectsSection({ sectionRef }: ProjectsSectionProps) {
             title: "Lumini",
             description: t('project.lumini.description'),
             tags: ["NestJS", "Next.js", "PostgreSQL"],
-            image: logoLumini,
+            image: "/projects/lumini/dashboard.jpg",
+            gallery: [
+                { src: "/projects/lumini/dashboard.jpg", caption: t('gallery.lumini.dashboard') },
+                { src: "/projects/lumini/casos.jpg", caption: t('gallery.lumini.casos') },
+                { src: "/projects/lumini/financeiro.jpg", caption: t('gallery.lumini.financeiro') },
+                { src: "/projects/lumini/clientes.jpg", caption: t('gallery.lumini.clientes') },
+                { src: "/projects/lumini/crm.jpg", caption: t('gallery.lumini.crm') },
+            ],
             details: t('project.lumini.details'),
             link: "https://luminiadvocacia.com.br",
         },
@@ -42,9 +36,33 @@ export default function ProjectsSection({ sectionRef }: ProjectsSectionProps) {
             title: "Sentinela",
             description: t('project.sentinela.description'),
             tags: ["Spring Boot", "React", "PostgreSQL"],
-            image: logoSentinela,
+            image: "/projects/sentinela/dashboard.jpg",
+            gallery: [
+                { src: "/projects/sentinela/dashboard.jpg", caption: t('gallery.sentinela.dashboard') },
+                { src: "/projects/sentinela/mapa.jpg", caption: t('gallery.sentinela.mapa') },
+                { src: "/projects/sentinela/suspeitos.jpg", caption: t('gallery.sentinela.suspeitos') },
+                { src: "/projects/sentinela/mural-rotas.jpg", caption: t('gallery.sentinela.rotas') },
+                { src: "/projects/sentinela/ocorrencia.jpg", caption: t('gallery.sentinela.ocorrencias') },
+                { src: "/projects/sentinela/vistorias.jpg", caption: t('gallery.sentinela.vistorias') },
+            ],
             details: t('project.sentinela.details'),
             link: "https://sentinelasec.com.br",
+        },
+        {
+            id: "proj-dently",
+            title: "Dently",
+            description: t('project.dently.description'),
+            tags: ["NestJS", "Next.js", "Prisma", "Redis"],
+            image: "/projects/dently/dashboard.jpg",
+            gallery: [
+                { src: "/projects/dently/dashboard.jpg", caption: t('gallery.dently.dashboard') },
+                { src: "/projects/dently/agenda.jpg", caption: t('gallery.dently.agenda') },
+                { src: "/projects/dently/paciente.jpg", caption: t('gallery.dently.paciente') },
+                { src: "/projects/dently/tratamentos.jpg", caption: t('gallery.dently.tratamentos') },
+                { src: "/projects/dently/financeiro.jpg", caption: t('gallery.dently.financeiro') },
+                { src: "/projects/dently/relatorios.jpg", caption: t('gallery.dently.relatorios') },
+            ],
+            details: t('project.dently.details'),
         },
         {
             id: "proj-samuel",

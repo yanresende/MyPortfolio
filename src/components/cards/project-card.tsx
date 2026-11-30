@@ -8,13 +8,15 @@ import { Badge } from "@/components/ui/badge"
 import { ExternalLink, ArrowUpRight, Code2, Sparkles } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
 import { useLanguage } from "@/contexts/language-context"
+import ProjectGallery, { type GallerySlide } from "./project-gallery"
 
-type Project = {
+export type Project = {
     id: string
     title: string
     description: string
     tags: string[]
     image: string | StaticImageData
+    gallery?: GallerySlide[]
     link?: string
     github?: string
     details: string
@@ -72,7 +74,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             </DialogTrigger>
 
             <AnimatePresence>
-                <DialogContent className="max-w-3xl bg-gradient-to-br from-slate-900/98 via-slate-800/95 to-slate-900/98 backdrop-blur-xl border border-white/10 text-white overflow-hidden">
+                <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-autobg-gradient-to-br from-slate-900/98 via-slate-800/95 to-slate-900/98 backdrop-blur-xl border border-white/10 text-white overflow-hidden">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95, y: 20 }}
                         animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -120,7 +122,10 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                             transition={{ delay: 0.2, duration: 0.4 }}
                             className="space-y-6"
                         >
-                            {/* Imagem em destaque */}
+                            {/* Galeria deslizável ou imagem em destaque */}
+                            {project.gallery && project.gallery.length > 0 ? (
+                                <ProjectGallery slides={project.gallery} title={project.title} />
+                            ) : (
                             <div className="flex justify-center">
                                 <div className="w-full max-w-md relative">
                                     <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-violet-500/10 to-fuchsia-500/10 p-1">
@@ -136,6 +141,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                                     </div>
                                 </div>
                             </div>
+                            )}
 
                             {/* Conteúdo principal */}
                             <div className="grid lg:grid-cols-3 gap-6">

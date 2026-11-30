@@ -52,8 +52,30 @@ const translations = {
         'project.lumini.description': 'SaaS para escritórios de advocacia, em produção com assinatura recorrente.',
         'project.lumini.details': 'SaaS completo para escritórios de advocacia, em produção com assinatura recorrente via Stripe. Calcula prazos processuais em dias úteis pelo CPC, integra com Google Agenda e DataJud (CNJ), tem financeiro com DRE e conciliação bancária e portal do cliente. Arquitetura multi-tenant com Row Level Security no PostgreSQL, permissões por cargo, autenticação em dois fatores e trilha de auditoria. NestJS, Next.js, TypeScript, Prisma e PostgreSQL.',
 
+        'gallery.lumini.dashboard': 'Painel com prazos urgentes, audiências e indicadores',
+        'gallery.lumini.casos': 'Casos com fase, responsável e próximo prazo',
+        'gallery.lumini.financeiro': 'Financeiro com faturamento, receita por área e DRE',
+        'gallery.lumini.clientes': 'Cadastro de clientes PF e PJ com portal do cliente',
+        'gallery.lumini.crm': 'CRM com pipeline de prospecção',
+
         'project.sentinela.description': 'Sistema de gestão de segurança patrimonial em produção, com app Android.',
         'project.sentinela.details': 'Sistema de gestão de segurança patrimonial em produção, com ocorrências, fichas de suspeitos, rotas de patrulha, escalas, mapa de calor, alertas automáticos, relatórios em PDF e reconhecimento facial. App Android com notificações push. Arquitetura multi-tenant com Row Level Security, autenticação em dois fatores, testes automatizados e CI/CD. Java, Spring Boot, React, PostgreSQL e Capacitor.',
+
+        'gallery.sentinela.dashboard': 'Painel de segurança com alertas e módulos do período',
+        'gallery.sentinela.mapa': 'Mapa de calor de vandalismos',
+        'gallery.sentinela.suspeitos': 'Banco de suspeitos com capturas e reincidência',
+        'gallery.sentinela.rotas': 'Mural de rotas e equipes por turno',
+        'gallery.sentinela.ocorrencias': 'Calendário de ocorrências de vandalismo',
+        'gallery.sentinela.vistorias': 'Vistorias em sites e armários',
+
+        'project.dently.description': 'SaaS para clínicas odontológicas, com agenda, odontograma e financeiro.',
+        'project.dently.details': 'SaaS para clínicas odontológicas, com agenda por dentista e sala, odontograma, planos de tratamento, convênios TISS, estoque, comissões, lembretes por WhatsApp e prontuário criptografado. Arquitetura multi-tenant com Row Level Security no PostgreSQL, permissões por cargo, autenticação em dois fatores e trilha de auditoria. NestJS, Next.js, TypeScript, Prisma e Redis. Telas com dados fictícios.',
+        'gallery.dently.dashboard': 'Dashboard com agenda do dia, faturamento e alertas',
+        'gallery.dently.agenda': 'Agenda semanal por dentista e consultório',
+        'gallery.dently.paciente': 'Ficha do paciente com histórico, odontograma e anamnese',
+        'gallery.dently.tratamentos': 'Planos de tratamento com aprovação e progresso',
+        'gallery.dently.financeiro': 'Financeiro com contas a receber, caixa e despesas',
+        'gallery.dently.relatorios': 'Relatórios de receita, produção e origem dos pacientes',
 
         'project.samuel.description': 'Portfólio para o criador de conteúdo Samuel Bola, feito para cliente.',
         'project.samuel.details': 'Site-portfólio desenvolvido para o criador de conteúdo Samuel Bola, reunindo marcas parceiras, cupons de desconto, cases de eventos, vídeos em destaque e métricas das redes sociais. Interface com animações e totalmente responsiva. Next.js, TypeScript, Tailwind CSS e Framer Motion.',
@@ -162,8 +184,30 @@ const translations = {
         'project.lumini.description': 'SaaS for law firms, in production with recurring subscriptions.',
         'project.lumini.details': 'Full SaaS for law firms, in production with recurring subscriptions via Stripe. Calculates procedural deadlines in business days under the Brazilian Civil Procedure Code, integrates with Google Calendar and DataJud (CNJ), and includes financials with income statement, bank reconciliation and a client portal. Multi-tenant architecture with PostgreSQL Row Level Security, role-based permissions, two-factor authentication and audit trail. NestJS, Next.js, TypeScript, Prisma and PostgreSQL.',
 
+        'gallery.lumini.dashboard': 'Dashboard with urgent deadlines, hearings and KPIs',
+        'gallery.lumini.casos': 'Cases with stage, owner and next deadline',
+        'gallery.lumini.financeiro': 'Financials with revenue, income by practice area and P&L',
+        'gallery.lumini.clientes': 'Individual and company clients with a client portal',
+        'gallery.lumini.crm': 'CRM with a prospecting pipeline',
+
         'project.sentinela.description': 'Property security management system in production, with an Android app.',
         'project.sentinela.details': 'Property security management system in production, with incident reports, suspect records, patrol routes, shift schedules, heat map, automatic alerts, PDF reports and facial recognition. Android app with push notifications. Multi-tenant architecture with Row Level Security, two-factor authentication, automated tests and CI/CD. Java, Spring Boot, React, PostgreSQL and Capacitor.',
+
+        'gallery.sentinela.dashboard': 'Security dashboard with alerts and period modules',
+        'gallery.sentinela.mapa': 'Vandalism heat map',
+        'gallery.sentinela.suspeitos': 'Suspect records with captures and repeat offenses',
+        'gallery.sentinela.rotas': 'Route board with teams per shift',
+        'gallery.sentinela.ocorrencias': 'Vandalism incident calendar',
+        'gallery.sentinela.vistorias': 'Site and cabinet inspections',
+
+        'project.dently.description': 'SaaS for dental clinics, with scheduling, dental chart and financials.',
+        'project.dently.details': 'SaaS for dental clinics, with scheduling by dentist and room, dental chart, treatment plans, TISS insurance billing, inventory, commissions, WhatsApp reminders and encrypted medical records. Multi-tenant architecture with PostgreSQL Row Level Security, role-based permissions, two-factor authentication and audit trail. NestJS, Next.js, TypeScript, Prisma and Redis. Screens use fictitious data.',
+        'gallery.dently.dashboard': 'Dashboard with today\'s schedule, revenue and alerts',
+        'gallery.dently.agenda': 'Weekly schedule by dentist and office',
+        'gallery.dently.paciente': 'Patient record with history, dental chart and anamnesis',
+        'gallery.dently.tratamentos': 'Treatment plans with approval and progress',
+        'gallery.dently.financeiro': 'Financials with receivables, cash and expenses',
+        'gallery.dently.relatorios': 'Revenue, production and patient source reports',
 
         'project.samuel.description': 'Portfolio for content creator Samuel Bola, built for a client.',
         'project.samuel.details': 'Portfolio website built for content creator Samuel Bola, featuring partner brands, discount coupons, event cases, featured videos and social media metrics. Animated, fully responsive interface. Next.js, TypeScript, Tailwind CSS and Framer Motion.',
