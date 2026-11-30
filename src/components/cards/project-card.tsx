@@ -74,7 +74,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             </DialogTrigger>
 
             <AnimatePresence>
-                <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-autobg-gradient-to-br from-slate-900/98 via-slate-800/95 to-slate-900/98 backdrop-blur-xl border border-white/10 text-white overflow-hidden">
+                <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto overflow-x-hidden bg-gradient-to-br from-slate-900/98 via-slate-800/95 to-slate-900/98 backdrop-blur-xl border border-white/10 text-white">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95, y: 20 }}
                         animate={{ opacity: 1, scale: 1, y: 0 }}
