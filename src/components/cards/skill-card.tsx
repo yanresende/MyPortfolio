@@ -1,30 +1,33 @@
+import { KeyRound, ShieldCheck, type LucideIcon } from "lucide-react"
+
+const genericIcons: Record<string, LucideIcon> = { shield: ShieldCheck, key: KeyRound }
+
 interface SkillCardProps {
     name: string
+    /** URL do logo; ou "icon:shield" / "icon:key" para um ícone genérico */
     logoUrl: string
-    level: number
+    /** Ícones monocromáticos (pretos por padrão) que precisam ficar brancos no fundo escuro */
+    mono?: boolean
 }
 
-export default function SkillCard({ name, logoUrl, level }: SkillCardProps) {
-    // Lista de ícones que precisam ficar brancos (ícones que são naturalmente pretos)
-    const whiteIcons = ['GitHub', 'Draw.io']
-    const shouldBeWhite = whiteIcons.includes(name)
+export default function SkillCard({ name, logoUrl, mono = false }: SkillCardProps) {
+    const Generic = logoUrl.startsWith("icon:") ? genericIcons[logoUrl.slice(5)] : undefined
 
     return (
-        <div className="group flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 p-3 transition hover:border-violet-500/40 hover:bg-white/[0.07]">
-            <img
-                src={logoUrl || "/placeholder.svg"}
-                alt={`Logo ${name}`}
-                width={28}
-                height={28}
-                className={`h-7 w-7 rounded-sm object-contain ${shouldBeWhite ? 'brightness-0 invert' : ''
-                    }`}
-            />
-            <div className="flex-1">
-                <div className="font-medium text-white">{name}</div>
-                <div className="mt-2 h-1.5 w-full rounded bg-white/10">
-                    <div className="h-1.5 rounded bg-gradient-to-r from-fuchsia-500 to-violet-600 transition-all duration-500" style={{ width: `${level}%` }} />
-                </div>
-            </div>
+        <div className="group flex items-center gap-2.5 rounded-lg border border-white/10 bg-white/5 px-3 py-2 transition hover:border-violet-500/40 hover:bg-white/[0.07]">
+            {Generic ? (
+                <Generic className="h-[22px] w-[22px] text-violet-300" aria-hidden />
+            ) : (
+                <img
+                    src={logoUrl}
+                    alt={`Logo ${name}`}
+                    width={22}
+                    height={22}
+                    loading="lazy"
+                    className={`h-[22px] w-[22px] rounded-sm object-contain ${mono ? "brightness-0 invert" : ""}`}
+                />
+            )}
+            <span className="text-sm font-medium text-white">{name}</span>
         </div>
     )
 }

@@ -106,6 +106,15 @@ const translations = {
         // Experience Section
         'experience.title': 'Experiência',
         'experience.description': 'Linguagens, ferramentas e plataformas que utilizo:',
+        'experience.timeline.description': 'Minha trajetória profissional:',
+        'experience.skills.title': 'Competências',
+        'experience.repo': 'Repositório',
+        'experience.group.backend': 'Back-end',
+        'experience.group.frontend': 'Front-end',
+        'experience.group.infra': 'Banco e infraestrutura',
+        'experience.group.security': 'Segurança',
+        'experience.group.mobile': 'Mobile',
+        'experience.group.tools': 'Testes e ferramentas',
 
         // Contact Section
         'contact.title': 'Contato',
@@ -238,6 +247,15 @@ const translations = {
         // Experience Section
         'experience.title': 'Experience',
         'experience.description': 'Languages, tools and platforms I use:',
+        'experience.timeline.description': 'My professional journey:',
+        'experience.skills.title': 'Skills',
+        'experience.repo': 'Repository',
+        'experience.group.backend': 'Back-end',
+        'experience.group.frontend': 'Front-end',
+        'experience.group.infra': 'Database & infrastructure',
+        'experience.group.security': 'Security',
+        'experience.group.mobile': 'Mobile',
+        'experience.group.tools': 'Testing & tools',
 
         // Contact Section
         'contact.title': 'Contact',
