@@ -90,10 +90,10 @@ type Job = {
 
 const jobs: Job[] = [
     {
-        company: "Autônomo",
+        company: "Lunar Code",
         period: "02/2026 — atual",
         current: true,
-        context: { pt: "Sistemas SaaS desenvolvidos de ponta a ponta", en: "Self-employed · End-to-end SaaS products" },
+        context: { pt: "Sistemas SaaS desenvolvidos de ponta a ponta", en: "End-to-end SaaS products" },
         role: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" },
         bullets: {
             pt: [
@@ -187,7 +187,7 @@ export default function ExperienceSection({ sectionRef }: ExperienceSectionProps
                                         <h3 className="text-lg font-semibold text-white">{job.role[lang]}</h3>
                                         <p className="flex items-center gap-1.5 text-sm text-violet-300">
                                             <Briefcase className="h-3.5 w-3.5" />
-                                            {lang === "en" && job.company === "Autônomo" ? "Self-employed" : job.company}
+                                            {job.company}
                                         </p>
                                     </div>
                                     <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-white/80">
