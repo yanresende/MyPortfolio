@@ -49,14 +49,14 @@ const translations = {
         'projects.technologies': 'Tecnologias',
 
         // Project Details
-        'project.contagem-niver.description': 'Sistema de convite para festa de aniversário com contagem regressiva.',
-        'project.contagem-niver.details': 'Sistema completo de convite para festa de aniversário com contagem regressiva, desenvolvido com tecnologias web fundamentais (HTML, CSS e JavaScript).',
+        'project.lumini.description': 'SaaS para escritórios de advocacia, em produção com assinatura recorrente.',
+        'project.lumini.details': 'SaaS completo para escritórios de advocacia, em produção com assinatura recorrente via Stripe. Calcula prazos processuais em dias úteis pelo CPC, integra com Google Agenda e DataJud (CNJ), tem financeiro com DRE e conciliação bancária e portal do cliente. Arquitetura multi-tenant com Row Level Security no PostgreSQL, permissões por cargo, autenticação em dois fatores e trilha de auditoria. NestJS, Next.js, TypeScript, Prisma e PostgreSQL.',
 
-        'project.disneyplus-tematica.description': 'Plataforma de cursos voltada para compartilhamento de conteúdos de tecnologia.',
-        'project.disneyplus-tematica.details': 'Plataforma educacional completa para cursos de tecnologia, organizada em módulos e aulas. Sistema robusto desenvolvido com React.js no frontend e Java Spring Boot no backend, proporcionando uma experiência de aprendizado estruturada e intuitiva.',
+        'project.sentinela.description': 'Sistema de gestão de segurança patrimonial em produção, com app Android.',
+        'project.sentinela.details': 'Sistema de gestão de segurança patrimonial em produção, com ocorrências, fichas de suspeitos, rotas de patrulha, escalas, mapa de calor, alertas automáticos, relatórios em PDF e reconhecimento facial. App Android com notificações push. Arquitetura multi-tenant com Row Level Security, autenticação em dois fatores, testes automatizados e CI/CD. Java, Spring Boot, React, PostgreSQL e Capacitor.',
 
-        'project.my-portfolio.description': 'Meu portfólio pessoal, apresentando meus projetos, vídeos, artigos e experiência.',
-        'project.my-portfolio.details': 'Meu portfólio pessoal, desenvolvido com React.js e Next.js, apresentando meus projetos, vídeos, artigos e experiência de forma organizada e visualmente atraente. O site é responsivo e otimizado para uma excelente experiência do usuário em diferentes dispositivos.',
+        'project.samuel.description': 'Portfólio para o criador de conteúdo Samuel Bola, feito para cliente.',
+        'project.samuel.details': 'Site-portfólio desenvolvido para o criador de conteúdo Samuel Bola, reunindo marcas parceiras, cupons de desconto, cases de eventos, vídeos em destaque e métricas das redes sociais. Interface com animações e totalmente responsiva. Next.js, TypeScript, Tailwind CSS e Framer Motion.',
 
         'project.lmm-advocacia.description': 'Site institucional para a advocacia LMM.',
         'project.lmm-advocacia.details': 'Site institucional completo para a advocacia LMM apresentando os serviços, equipe e informações importantes da empresa. O site é responsivo e otimizado para uma excelente experiência do usuário em diferentes dispositivos.',
@@ -159,14 +159,14 @@ const translations = {
         'projects.technologies': 'Technologies',
 
         // Project Details
-        'project.contagem-niver.description': 'Birthday party invitation system with countdown timer.',
-        'project.contagem-niver.details': 'Complete birthday party invitation system with countdown timer, developed using fundamental web technologies (HTML, CSS, and JavaScript).',
+        'project.lumini.description': 'SaaS for law firms, in production with recurring subscriptions.',
+        'project.lumini.details': 'Full SaaS for law firms, in production with recurring subscriptions via Stripe. Calculates procedural deadlines in business days under the Brazilian Civil Procedure Code, integrates with Google Calendar and DataJud (CNJ), and includes financials with income statement, bank reconciliation and a client portal. Multi-tenant architecture with PostgreSQL Row Level Security, role-based permissions, two-factor authentication and audit trail. NestJS, Next.js, TypeScript, Prisma and PostgreSQL.',
 
-        'project.disneyplus-tematica.description': 'Landing page theme for Disney +.',
-        'project.disneyplus-tematica.details': 'Complete landing page for a Disney + theme, developed using fundamental web technologies (HTML, CSS and JavaScript).',
+        'project.sentinela.description': 'Property security management system in production, with an Android app.',
+        'project.sentinela.details': 'Property security management system in production, with incident reports, suspect records, patrol routes, shift schedules, heat map, automatic alerts, PDF reports and facial recognition. Android app with push notifications. Multi-tenant architecture with Row Level Security, two-factor authentication, automated tests and CI/CD. Java, Spring Boot, React, PostgreSQL and Capacitor.',
 
-        'project.my-portfolio.description': 'My personal portfolio, showcasing my projects, videos, articles and experience.',
-        'project.my-portfolio.details': 'My personal portfolio, developed with React.js and Next.js, showcasing my projects, videos, articles and experience in an organized and visually appealing way. The site is responsive and optimized for an excellent user experience across different devices.',
+        'project.samuel.description': 'Portfolio for content creator Samuel Bola, built for a client.',
+        'project.samuel.details': 'Portfolio website built for content creator Samuel Bola, featuring partner brands, discount coupons, event cases, featured videos and social media metrics. Animated, fully responsive interface. Next.js, TypeScript, Tailwind CSS and Framer Motion.',
 
         'project.lmm-advocacia.description': 'Institutional website for LMM advocacy.',
         'project.lmm-advocacia.details': 'Complete institutional website for LMM advocacy presenting the company\'s services, team and important information. The site is responsive and optimized for an excellent user experience across different devices.',

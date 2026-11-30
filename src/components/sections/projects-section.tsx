@@ -3,17 +3,10 @@ import Section from "@/components/layout/section"
 import Reveal from "@/components/layout/reveal"
 import ProjectCard from "../cards/project-card"
 import { useLanguage } from "@/contexts/language-context"
-import logoEasyTraining from '../../../public/projects/logo-easytraining.png'
-import logoDisneyplusTematica from "../../../public/projects/logo-disneyplus-tematica.png"
-import logoContagemNiver from "../../../public/projects/logo-contagem-niver.png"
-import logoMyPortfolio from "../../../public/projects/logo-my-portfolio.png"
 import logoLmmAdvocacia from "../../../public/projects/logo-lmm-advocacia.png"
-import logoM2CPainel from "../../../public/projects/logo-m2c.png"
-import logoXulambs from "../../../public/projects/logo-xulambs.png"
-import logoHuni from "../../../public/projects/logo-huni.png"
-import logoGrupoScheilla from "../../../public/projects/logo-scheilla.png"
-import logoVirtus from "../../../public/projects/logo-virtus.png"
-import logoRentalCar from "../../../public/projects/logo-rentalcar.png"
+import logoLumini from "../../../public/projects/logo-lumini.png"
+import logoSentinela from "../../../public/projects/logo-sentinela.png"
+import logoSamuel from "../../../public/projects/logo-samuel.png"
 import type { StaticImageData } from "next/image"
 
 type Project = {
@@ -36,37 +29,35 @@ export default function ProjectsSection({ sectionRef }: ProjectsSectionProps) {
 
     const projects: Project[] = [
         {
-            id: "proj-1",
-            title: "Contagem Niver",
-            description: t('project.contagem-niver.description'),
-            tags: ["Scss", "Html", "JavaScript"],
-            image: logoContagemNiver,
-            details: t('project.contagem-niver.details'),
-            link: "https://contagem-niver-delta.vercel.app",
-            github: "https://github.com/yanresende/contagem_niver",
+            id: "proj-lumini",
+            title: "Lumini",
+            description: t('project.lumini.description'),
+            tags: ["NestJS", "Next.js", "PostgreSQL"],
+            image: logoLumini,
+            details: t('project.lumini.details'),
+            link: "https://luminiadvocacia.com.br",
         },
         {
-            id: "proj-2",
-            title: "Landing Page Tematica Para Disney +",
-            description: t('project.disneyplus-tematica.description'),
-            tags: ["Scss", "Html", "JavaScript"],
-            image: logoDisneyplusTematica,
-            details: t('project.disneyplus-tematica.details'),
-            link: "https://landingpage-tematica.vercel.app",
-            github: "https://github.com/yanresende/landingpage_tematica",
+            id: "proj-sentinela",
+            title: "Sentinela",
+            description: t('project.sentinela.description'),
+            tags: ["Spring Boot", "React", "PostgreSQL"],
+            image: logoSentinela,
+            details: t('project.sentinela.details'),
+            link: "https://sentinelasec.com.br",
         },
         {
-            id: "proj-3",
-            title: "My portfolio",
-            description: t('project.my-portfolio.description'),
-            tags: ["React.js", "Next.js", "TypeScript"],
-            image: logoMyPortfolio,
-            details: t('project.my-portfolio.details'),
-            link: "https://my-portfolio-lac-seven-28.vercel.app",
-            github: "https://github.com/yanresende/MyPortfolio",
+            id: "proj-samuel",
+            title: "Portfólio Samuel Bola",
+            description: t('project.samuel.description'),
+            tags: ["Next.js", "TypeScript", "Tailwind"],
+            image: logoSamuel,
+            details: t('project.samuel.details'),
+            link: "https://portifolio-samuel.vercel.app",
+            github: "https://github.com/yanresende/Portifolio_Samuel",
         },
         {
-            id: "proj-4",
+            id: "proj-lmm",
             title: "LMM Advocacia",
             description: t('project.lmm-advocacia.description'),
             tags: ["React.js", "Next.js", "TypeScript"],
@@ -74,7 +65,6 @@ export default function ProjectsSection({ sectionRef }: ProjectsSectionProps) {
             details: t('project.lmm-advocacia.details'),
             link: "https://lmmadvocacia.pro",
         },
-
     ]
 
     return (
